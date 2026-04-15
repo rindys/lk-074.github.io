@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Calibration Scope PT.GMF Aeroasia</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+body {font-family: Arial; margin:0; background:#f4f6f8;}
+
+/* HEADER */
+.topbar {
+  background:#fff;
+  padding:10px 20px;
+  border-bottom:1px solid #ddd;
+}
+.logo {height:40px;}
+
+.running-text {
+  background:#2b77c9;
+  color:white;
+  padding:8px;
+  font-size:15px;
+}
+
+/* CONTAINER */
+.container {padding:20px; max-width:1100px; margin:auto;}
+
+/* GRID */
+.grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:15px;
+}
+
+.card {
+  background:white;
+  padding:15px;
+  border-radius:10px;
+  cursor:pointer;
+  box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+.card:hover {transform:translateY(-3px);}
+.card i {color:#007BFF; font-size:22px;}
+.card h3 {margin:5px 0; color:#003A8F;}
+
+.card .sub {
+  font-size: 12px;
+  color: #777;
+  margin-top: 3px;
+}
+
+
+/* DETAIL */
+.detail {display:none; margin-top:20px;}
+.section {
+  background:white;
+  padding:20px;
+  border-radius:10px;
+  margin-bottom:15px;
+}
+
+/* FLEX */
+.flex {
+  display: flex;
+  gap: 20px;
+  align-items: left; /* penting biar sejajar */
+}
+
+.left {
+  flex: 1;
+  display: flex;
+  justify-content: left;
+}
+
+.left img {
+  max-width: 150px;  /* fix ukuran */
+  width: 100%;
+}
+
+.right {
+  flex: 1;
+}
+
+/* TABLE */
+table {
+  width:100%;
+  border-collapse:collapse;
+  background:#f9f9f9;
+}
+td {
+  padding:10px;
+  border-bottom:1px solid #ddd;
+  text-align:center;
+}
+
+/* FIX FONT */
+.section h2 {font-size:14px;}
+.section h3 {font-size:14px;}
+table td {font-size:13px;}
+
+/* BUTTON */
+.btn-section {text-align:center; margin-top:30px;}
+.btn {
+  padding:12px 20px;
+  background:#04914d;
+  color:white;
+  text-decoration:none;
+  border-radius:6px;
+  margin:5px;
+  display:inline-block;
+}
+.btn.secondary {background:#28a745;}
+
+/* FOOTER */
+.footer {
+  text-align:center;
+  font-size:12px;
+  color:#888;
+  padding:20px;
+}
+</style>
+
+<script>
+function showDetail(id){
+  document.querySelectorAll('.detail').forEach(d=>d.style.display='none');
+  document.getElementById(id).style.display='block';
+  window.scrollTo({top:document.getElementById(id).offsetTop-50,behavior:'smooth'});
+}
+</script>
+
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="topbar">
+  <img src="gmf aeroasia logo new blue.png" class="logo">
+</div>
+
+<div class="running-text">
+  <marquee>Calibration Scope PT. GMF Aeroasia - Accurate, Competitive, Traceable</marquee>
+</div>
+
+<div class="container">
+
+<!-- MENU -->
+<div class="grid">
+<div class="card" onclick="showDetail('dimensi')"><i class="fas fa-ruler"></i><h3>Dimensi</h3>
+<p class="sub">Vernier caliper, Dial indicator, Pin gauge, Meja rata dll</p>
+</div>
+<div class="card" onclick="showDetail('gaya')"><i class="fas fa-dumbbell"></i><h3>Gaya</h3>
+<p class="sub">Push Pull, Weighing Platform, Dynamometer, Load Cell dll</p>
+</div>
+<div class="card" onclick="showDetail('massa')"><i class="fas fa-scale-balanced"></i><h3>Massa</h3>
+<p class="sub">Timbangan</p>
+</div>
+<div class="card" onclick="showDetail('suhu')"><i class="fas fa-temperature-high"></i><h3>Suhu</h3>
+<p class="sub">Oven, Infrared Thermometer, Thermoindicator dll</p>
+</div>
+<div class="card" onclick="showDetail('tekanan')"><i class="fas fa-gauge-high"></i><h3>Tekanan</h3>
+<p class="sub">Test gauge, Pressure gauge, Vacum gauge dll</p>
+</div>
+<div class="card" onclick="showDetail('listrik')"><i class="fas fa-bolt"></i><h3>Kelistrikan</h3>
+<p class="sub">Capacitance meter, Sumber arus AC, Sumber arus DC dll</p>
+</div>
+<div class="card" onclick="showDetail('waktu')"><i class="fas fa-clock"></i><h3>Waktu & Frekuensi</h3>
+<p class="sub">Sumber Frekuensi, Stopwatch, Timer dll</p>
+</div>
+</div>
+
+<!-- DIMENSI -->
+<div id="dimensi" class="detail">
+
+<!-- MAJA RATA -->
+<div class="section">
+<h2>Maja Rata</h2>
+
+<div class="flex">
+<div class="left">
+<img src="meja rata.jpg">
+</div>
+
+<div class="right">
+<h3>Kapasitas</h3>
+<table>
+<tr><td>1800 mm</td><td>–</td><td>1200 mm</td></tr>
+</table>
+</div>
+</div>
+</div>
+
+<!-- STEP WEDGE -->
+<div class="section">
+<h2>Step Wedge</h2>
+
+<div class="flex">
+<div class="left">
+<img src="step wedge.jpg">
+</div>
+
+<div class="right">
+<h3>Kapasitas</h3>
+<table>
+<tr><td>2 mm</td><td>–</td><td>20 mm</td></tr>
+</table>
+</div>
+</div>
+</div>
+
+<!-- Depth Micrometer -->
+<div class="section">
+<h2>Depth Micrometer</h2>
+
+<div class="flex">
+<div class="left">
+<img src="depth micrometer.jpg">
+</div>
+
+<div class="right">
+<h3>Kapasitas</h3>
+<table>
+<tr><td>0 mm</td><td>–</td><td>25 mm</td></tr>
+<tr><td>0 inch</td><td>–</td><td>1 inch</td></tr>
+</table>
+</div>
+</div>
+</div>
+
+<!-- Vernier Caliper -->
+<div class="section">
+<h2>Vernier Caliper</h2>
+
+<div class="flex">
+<div class="left">
+<img src="caliper.jpg">
+</div>
+
+<div class="right">
+<h3>Kapasitas</h3>
+<table>
+<tr><td>0 mm</td><td>–</td><td>150 mm</td></tr>
+<tr><td>0 inch</td><td>–</td><td>12 inch</td></tr>
+</table>
+</div>
+</div>
+</div>
+
+<!-- Vernier Depth Gauge -->
+<div class="section">
+<h2>Vernier Depth Gauge</h2>
+
+<div class="flex">
+<div class="left">
+<img src="Vernier Depth Gauge.jpg">
+</div>
+
+<div class="right">
+<h3>Kapasitas</h3>
+<table>
+<tr><td>0 mm</td><td>–</td><td>375 mm</td></tr>
+</table>
+</div>
+</div>
+</div>
+
+<!--  Head Micrometer -->
+<div class="section">
+<h2> Head Micrometer</h2>
+
+<div class="flex">
+<div class="left">
+<img src="Head Micrometer.jpg">
+</div>
+
+<div class="right">
+<h3>Kapasitas</h3>
+<table>
+<tr><td>0 inch</td><td>–</td><td>1 inch</td></tr>
+</table>
+</div>
+</div>
+</div>
+
+<!--  Inside Micrometer Tubular -->
+<div class="section">
+<h2> Inside Micrometer Tubular</h2>
+
+<div class="flex">
+<div class="left">
+<img src="Inside Micrometer Tubular.jpg">
+</div>
+
+<div class="right">
+<h3>Kapasitas</h3>
+<table>
+<tr><td>1 inch</td><td>–</td><td>8 inch</td></tr>
+<tr><td>50 mm </td><td>–</td><td>75 mm</td></tr>
+</table>
+</div>
+</div>
+</div>
+
+<!--  Dial Indicator -->
+<div class="section">
+<h2> Dial Indicator</h2>
+
+<div class="flex">
+<div class="left">
+<img src="Diail Indicator.jpg">
+</div>
+
+<div class="right">
+<h3>Kapasitas</h3>
+<table>
+<tr><td>0 inch</td><td>–</td><td>1 inch</td></tr>
+<tr><td>0 mm </td><td>–</td><td>25 mm</td></tr>
+</table>
+</div>
+</div>
+</div> <!-- PENUTUP DIMENSI -->
+
+<!-- GAYA -->
+<div id="gaya" class="detail">
+
+<!-- Push Pull Gauge -->
+<div class="section">
+<h2>Push Pull Gauge</h2>
+
+<div class="flex">
+<div class="left">
+<img src="Push Pull Gauge.jpg">
+</div>
+
+<div class="right">
+<h3>Kapasitas</h3>
+<table>
+<tr><td>0 lbf</td><td>–</td><td> 50 lbf</td></tr>
+<tr><td>50 lbf</td><td>–</td><td> 200 lbf</td></tr>
+</table>
+</div>
+</div>
+</div>
+
+<!-- Weighing Platform -->
+<div class="section">
+<h2>Weighing Platform</h2>
+
+<div class="flex">
+<div class="left">
+<img src="Weighing Platform.jpg">
+</div>
+
+<div class="right">
+<h3>Kapasitas</h3>
+<table>
+<tr><td>0 lbf</td><td>–</td><td>  60000 lbf</td></tr>
+</table>
+</div>
+</div>
+</div>
+
+
+<!-- Dynamometer -->
+<div class="section">
+<h2>Dynamometer</h2>
+
+<div class="flex">
+<div class="left">
+<img src="dynamometer.jpg">
+</div>
+
+<div class="right">
+<h3>Kapasitas</h3>
+<table>
+<tr><td>0kgf</td><td>–</td><td>  8000kgf</td></tr>
+</table>
+</div>
+</div>
+</div>
+
+<!--  Load Cell -->
+<div class="section">
+<h2> Load Cell</h2>
+
+<div class="flex">
+<div class="left">
+<img src="load cell.jpg">
+</div>
+
+<div class="right">
+<h3>Kapasitas</h3>
+<table>
+<tr><td> 0kN</td><td>–</td><td>  63kN</td></tr>
+<tr><td> 63kN</td><td>–</td><td>  200kN</td></tr>
+<tr><td> 0kgf </td><td>–</td><td>  30000kgf </td></tr>
+</table>
+</div>
+</div>
+</div>
+
+<!--  Force Gauge -->
+<div class="section">
+<h2> Force Gauge</h2>
+
+<div class="flex">
+<div class="left">
+<img src="Force Gauge.jpg">
+</div>
+
+<div class="right">
+<h3>Kapasitas</h3>
+<table>
+<tr><td>  0 lbf</td><td>–</td><td>  250 lbf</td></tr>
+</table>
+</div>
+</div>
+</div>
+</div> <!-- PENUTUP GAYA -->
+</div> <!-- PENUTUP CONTAINER -->
+
+<!-- BUTTON -->
+<div class="btn-section">
+<a href="LK-074.pdf" class="btn">View Detail Ruang Lingkup</a>
+<a href="#" class="btn">LK-074</a>
+</div>
+
+<div class="footer">
+© 2026 PT GMF AeroAsia Tbk
+</div>
+
+</body>
+</html>
